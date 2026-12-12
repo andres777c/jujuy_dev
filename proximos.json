@@ -1,0 +1,35 @@
+{
+  "events": [],
+  "past": [
+    {
+      "cover": "https://images.lumacdn.com/uploads/ki/6c412341-62d3-433d-b3ac-9ed0bdded39a.png",
+      "end": "2026-11-28T21:00:00.000Z",
+      "name": "Dev3pack Global Hackathon · Build Station San Salvador de Jujuy ⚡",
+      "place": "Ing. Mario Italo Palanca 10 · San Salvador de Jujuy",
+      "start": "2026-11-28T12:00:00.000Z",
+      "timezone": "America/Argentina/Jujuy",
+      "url": "https://luma.com/77sgrkkh",
+      "where": "offline"
+    },
+    {
+      "cover": "https://images.lumacdn.com/uploads/2x/bbde4c1b-a4b8-4327-9c88-d696bcd70ada.png",
+      "end": "2026-11-12T23:00:00.000Z",
+      "name": "Argentina Space Jujuy · rumbo a Argentina Space Salta 2026",
+      "place": "Centro de Convenciones Salta",
+      "start": "2026-11-11T10:00:00.000Z",
+      "timezone": "America/Argentina/Salta",
+      "url": "https://luma.com/ypwk9hms",
+      "where": "offline"
+    },
+    {
+      "cover": "https://images.lumacdn.com/uploads/my/c4c566b7-1390-4221-942b-1752adaad16e.jpg",
+      "end": "2026-11-16T02:59:00.000Z",
+      "name": "Pre-Hackatón Tren Solar",
+      "place": "",
+      "start": "2026-11-01T12:00:00.000Z",
+      "timezone": "America/Argentina/Jujuy",
+      "url": "https://luma.com/0ymhr0t3",
+      "where": "offline"
+    }
+  ]
+}
